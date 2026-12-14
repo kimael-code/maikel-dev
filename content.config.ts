@@ -72,6 +72,13 @@ export default defineContentConfig({
             viewAllLabel: z.string()
           })
           .optional(),
+        latestNotes: z
+          .object({
+            title: z.string(),
+            description: z.string(),
+            viewAllLabel: z.string()
+          })
+          .optional(),
         stack: z
           .object({
             title: z.string(),
@@ -194,6 +201,19 @@ export default defineContentConfig({
         faq: createFaqSchema().optional(),
         images: z.array(createImageSchema()),
         language: z.enum(['en', 'es'])
+      })
+    }),
+    notes: defineCollection({
+      type: 'page',
+      source: 'notes/*.md',
+      schema: z.object({
+        title: z.string().nonempty(),
+        description: z.string().nonempty(),
+        date: z.string().nonempty(),
+        lang: z.enum(['es', 'en']),
+        tags: z.array(z.string()).default([]),
+        readingTime: z.number().optional(),
+        draft: z.boolean().optional()
       })
     })
   }

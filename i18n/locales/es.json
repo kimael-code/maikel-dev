@@ -2,6 +2,7 @@
   "About": "Sobre Mí",
   "Home": "Inicio",
   "Projects": "Proyectos",
+  "Notes": "Notas",
   "View Project": "Ver Proyecto",
   "Available for new projects": "Disponible para nuevos proyectos",
   "Not available at the moment": "No disponible en este momento",
@@ -15,6 +16,22 @@
   "Support Maikel on Ko-fi": "Apoya a Maikel en Ko-fi",
   "Click Ferris to cycle notes": "Haz clic en Ferris para ver otra nota",
   "Next note": "Siguiente nota",
+  "notes": {
+    "titlePrefix": "Notas,",
+    "titleHighlight": "Bitácora Técnica.",
+    "description": "Apuntes breves sobre mi transición a Rust y Laravel Rust, automatización DevOps con Docker y lecciones prácticas construyendo sistemas web.",
+    "seoTitle": "Notas y Bitácora Técnica | Maikel Carballo",
+    "seoDescription": "Apuntes técnicos y aprendizajes de Maikel Carballo sobre Rust, Laravel Rust, Vue, PostgreSQL y DevOps con Docker.",
+    "allTags": "Todas",
+    "minRead": "{n} min",
+    "backToNotes": "Volver a Notas",
+    "writtenIn": "Escrita en {lang}",
+    "empty": "No hay notas con esta etiqueta todavía.",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "discussPrompt": "¿Tienes comentarios o quieres intercambiar ideas sobre esta nota?",
+    "discussAction": "Escríbeme"
+  },
   "seo": {
     "titleTemplate": "%s - Portafolio de Maikel Carballo",
     "error": {

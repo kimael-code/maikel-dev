@@ -2,6 +2,7 @@
   "About": "About",
   "Home": "Home",
   "Projects": "Projects",
+  "Notes": "Notes",
   "View Project": "View Project",
   "Available for new projects": "Available for new projects",
   "Not available at the moment": "Not available at the moment",
@@ -15,6 +16,22 @@
   "Support Maikel on Ko-fi": "Support Maikel on Ko-fi",
   "Click Ferris to cycle notes": "Click Ferris to cycle notes",
   "Next note": "Next note",
+  "notes": {
+    "titlePrefix": "Notes,",
+    "titleHighlight": "Technical Log.",
+    "description": "Short field notes documenting my transition into Rust and Laravel Rust, Docker DevOps workflows, and practical lessons from building production web systems.",
+    "seoTitle": "Technical Notes & Log | Maikel Carballo",
+    "seoDescription": "Technical notes and learnings by Maikel Carballo covering Rust, Laravel Rust, Vue, PostgreSQL, and Docker DevOps.",
+    "allTags": "All",
+    "minRead": "{n} min",
+    "backToNotes": "Back to Notes",
+    "writtenIn": "Written in {lang}",
+    "empty": "No notes match this tag yet.",
+    "previous": "Previous",
+    "next": "Next",
+    "discussPrompt": "Have thoughts or feedback on this note?",
+    "discussAction": "Get in touch"
+  },
   "seo": {
     "titleTemplate": "%s - Maikel Carballo Portfolio",
     "error": {

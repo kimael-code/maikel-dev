@@ -14,11 +14,11 @@ const nextLocale = computed(() => (locale.value === 'en' ? 'es' : 'en'))
       color="neutral"
       variant="ghost"
       size="sm"
-      class="rounded-full font-medium text-xs px-2 gap-1 text-muted hover:text-highlighted"
+      class="rounded-full font-medium text-xs px-1.5 sm:px-2 gap-1 text-muted hover:text-highlighted"
     >
       <UIcon
         name="i-lucide-languages"
-        class="size-3.5 shrink-0"
+        class="hidden sm:inline-block size-3.5 shrink-0"
       />
       <span class="uppercase font-mono text-xs font-semibold tracking-wider">{{ locale }}</span>
     </UButton>

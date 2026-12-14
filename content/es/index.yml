@@ -53,6 +53,10 @@ now:
   link:
     label: "Explorar Laravel Rust"
     to: "https://laravel.com/rust"
+latestNotes:
+  title: "Notas Recientes"
+  description: "Apuntes breves sobre Rust, Laravel y automatización DevOps."
+  viewAllLabel: "Ver todas"
 stack:
   title: "Mi Stack Principal"
   description: "Las tecnologías centrales que utilizo en producción y la nueva frontera que estoy explorando."

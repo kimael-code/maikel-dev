@@ -28,6 +28,19 @@ const featuredProjects = computed(() => {
 
 const totalProjectsCount = computed(() => allProjects.value?.length ?? 0)
 
+const { data: allNotes } = await useAsyncData('home-notes', () => {
+  return queryCollection('notes')
+    .order('date', 'DESC')
+    .all()
+})
+
+const publishedNotes = computed(() => {
+  return (allNotes.value ?? []).filter(note => !note.draft)
+})
+
+const recentNotes = computed(() => publishedNotes.value.slice(0, 3))
+const totalNotesCount = computed(() => publishedNotes.value.length)
+
 useSeoMeta({
   title: () => page.value?.seo?.title || page.value?.title,
   ogTitle: () => page.value?.seo?.title || page.value?.title,
@@ -56,6 +69,12 @@ useSeoMeta({
     <LandingRustJourney
       v-if="page.now"
       :now="page.now"
+    />
+    <LandingLatestNotes
+      v-if="page.latestNotes && recentNotes.length"
+      :section="page.latestNotes"
+      :notes="recentNotes"
+      :total-count="totalNotesCount"
     />
     <UPageSection
       v-if="page.stack"

@@ -53,6 +53,10 @@ now:
   link:
     label: "Explore Laravel Rust"
     to: "https://laravel.com/rust"
+latestNotes:
+  title: "Latest Notes"
+  description: "Short field notes on Rust, Laravel, and DevOps automation."
+  viewAllLabel: "View all"
 stack:
   title: "Core Stack"
   description: "The technologies I rely on in production—and the next frontier I'm actively exploring."
