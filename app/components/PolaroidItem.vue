@@ -21,9 +21,9 @@ defineProps<{
       :alt="image.alt"
       loading="lazy"
       decoding="async"
-      class="size-32 object-cover"
+      class="size-24 sm:size-32 object-cover"
     >
-    <span class="w-32 text-xs text-black font-serif font-medium text-center mt-2">
+    <span class="w-24 sm:w-32 text-xs text-black font-serif font-medium text-center mt-2">
       {{ image.alt }}
     </span>
   </div>

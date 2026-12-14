@@ -74,7 +74,7 @@ useSeoMeta({
         <MDC :value="page.personal" />
 
         <div
-          class="flex flex-row justify-center items-center py-10 -space-x-8"
+          class="flex flex-row justify-center items-center py-10 -space-x-10 sm:-space-x-8"
         >
           <PolaroidItem
             v-for="(image, index) in page.images"

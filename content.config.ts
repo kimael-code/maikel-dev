@@ -56,15 +56,33 @@ export default defineContentConfig({
               z.object({
                 name: z.string(),
                 icon: z.string(),
-                color: z.string().optional()
+                color: z.string().optional(),
+                badge: z.string().optional(),
+                highlight: z.boolean().optional()
               })
             )
+          })
+          .optional(),
+        now: z
+          .object({
+            title: z.string(),
+            eyebrow: z.string(),
+            command: z.string(),
+            description: z.string(),
+            focus: z.array(z.string()),
+            ferrisNotes: z.array(z.string()),
+            link: z
+              .object({
+                label: z.string(),
+                to: z.string()
+              })
+              .optional()
           })
           .optional(),
         experience: createBaseSchema().extend({
           items: z.array(
             z.object({
-              date: z.date(),
+              date: z.string(),
               position: z.string(),
               company: z.object({
                 name: z.string(),
@@ -87,6 +105,31 @@ export default defineContentConfig({
             })
           )
         }),
+        contact: z
+          .object({
+            title: z.string(),
+            description: z.string(),
+            gateHint: z.string(),
+            sliderLabel: z.string(),
+            unlockedHint: z.string(),
+            recommendedBadge: z.string(),
+            resetLabel: z.string(),
+            channels: z.object({
+              linkedin: z.object({
+                label: z.string(),
+                caption: z.string()
+              }),
+              discord: z.object({
+                label: z.string(),
+                caption: z.string()
+              }),
+              bluesky: z.object({
+                label: z.string(),
+                caption: z.string()
+              })
+            })
+          })
+          .optional(),
         language: z.enum(['en', 'es'])
       })
     }),
@@ -129,7 +172,9 @@ export default defineContentConfig({
               z.object({
                 name: z.string(),
                 icon: z.string(),
-                color: z.string().optional()
+                color: z.string().optional(),
+                badge: z.string().optional(),
+                highlight: z.boolean().optional()
               })
             )
           })

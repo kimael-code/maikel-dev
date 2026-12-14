@@ -32,6 +32,10 @@ useSeoMeta({
       <LandingAbout :page />
       <LandingWorkExperience :page />
     </UPageSection>
+    <LandingRustJourney
+      v-if="page.now"
+      :now="page.now"
+    />
     <UPageSection
       v-if="page.stack"
       id="stack"
@@ -60,5 +64,9 @@ useSeoMeta({
       <LandingStack :items="page.stack.items" />
     </UPageSection>
     <LandingFAQ :page />
+    <LandingContactGate
+      v-if="page.contact"
+      :contact="page.contact"
+    />
   </UPage>
 </template>

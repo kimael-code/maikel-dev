@@ -1,9 +1,9 @@
 seo:
   title: "Maikel Carballo - Full Stack Web Developer & DevOps"
-  description: "Portfolio of Maikel Carballo, a Full Stack Web Developer with DevOps expertise and over 6 years of experience in PHP, Laravel, Vue.js, Nuxt, PostgreSQL, and Docker."
-  keywords: "Full Stack Web Developer, DevOps, PHP Developer, Laravel Developer, Venezuela Programmer, Maikel Carballo, Vue.js, Inertia.js, PostgreSQL, TypeScript, Nuxt, Docker, CI/CD."
-title: "Maikel Carballo: Full Stack Web Developer & IT Professor"
-description: "Building and deploying robust, scalable, and secure web solutions to optimize real-world processes. Over 6 years of experience in Full Stack development (Laravel, Vue.js, Nuxt, PostgreSQL) and DevOps automation with Docker and CI/CD."
+  description: "Portfolio of Maikel Carballo, a Full Stack Web Developer with DevOps expertise and over 6 years of experience in PHP, Laravel, Vue.js, Nuxt, PostgreSQL, Docker, and exploring Rust."
+  keywords: "Full Stack Web Developer, DevOps, PHP Developer, Laravel Developer, Rust, Laravel Rust, Venezuela Programmer, Maikel Carballo, Vue.js, Inertia.js, PostgreSQL, TypeScript, Nuxt, Docker, CI/CD."
+title: "Maikel Carballo: Full Stack Web Developer & DevOps"
+description: "Building and deploying robust, scalable, and secure web solutions to optimize real-world processes. Over 6 years of experience in Full Stack development (Laravel, Vue.js, Nuxt, PostgreSQL), DevOps automation with Docker and CI/CD, and exploring Rust."
 hero:
   images:
     - src: /hero/arkeo-1.avif
@@ -31,8 +31,8 @@ hero:
 about:
   title: "About Me"
   description: |
-    Hello! I'm Maikel Carballo, a Full Stack Web Developer with a strong DevOps focus and IT Professor based in La Guaira, Venezuela.
-    With over 6 years of experience, I design, build, and automate the deployment of web applications that modernize operational workflows, clean up legacy data, and deliver real value to organizations and businesses.
+    Hello! I'm Maikel Carballo, a Full Stack Web Developer with a strong DevOps focus based in La Guaira, Venezuela.
+    With over 6 years of experience—and academic roots in computer science education—I design, build, and automate the deployment of web applications that modernize operational workflows, clean up legacy data, and deliver real value to organizations and businesses.
 experience:
   title: Work Experience
   items:
@@ -57,9 +57,25 @@ experience:
         # logo: "i-simple-icons-linear"
         url: "https://une.edu.ve/"
         color: "#9b9b2c"
+now:
+  title: "On My Radar"
+  eyebrow: "Next chapter · Becoming a Rustacean"
+  command: "laravel new app --rust"
+  description: "I'm currently diving into Rust to bring my production experience with Laravel, Inertia, and Vue into a new tier of memory safety and performance—starting to explore Laravel Rust (Tokio + Axum)."
+  focus:
+    - "Rust fundamentals (Ownership & Borrowing)"
+    - "Laravel Rust (Beta · Tokio + Axum)"
+    - "Inertia + Vue on a Rust backend"
+  ferrisNotes:
+    - "Compiling a new chapter: from Laravel PHP + Vue toward Rust."
+    - "When it passes the borrow checker, production feels calmer."
+    - "Next milestone: multi-stage Docker builds with tiny Rust binaries."
+  link:
+    label: "Explore Laravel Rust"
+    to: "https://laravel.com/rust"
 stack:
   title: "Core Stack"
-  description: "The central technologies I use to bring modern and robust projects to life."
+  description: "The technologies I rely on in production—and the next frontier I'm actively exploring."
   items:
     - name: "Laravel"
       icon: "i-simple-icons-laravel"
@@ -82,6 +98,11 @@ stack:
     - name: "Docker"
       icon: "i-simple-icons-docker"
       color: "#2496ED"
+    - name: "Rust"
+      icon: "i-simple-icons-rust"
+      color: "#CE422B"
+      badge: "Learning"
+      highlight: true
 faq:
   title: Frequently Asked Questions
   description: Clear answers about my services, technical background, and work models.
@@ -108,4 +129,22 @@ faq:
         - label: "How do you integrate Artificial Intelligence into your engineering workflow?"
           content: |
             I use **Agentic AI** as an engineering copilot to accelerate code analysis, automated test authoring, refactoring, debugging, and technical documentation. Every architectural decision, data model, security policy, and business rule is strictly reviewed and validated under my professional judgment.
+contact:
+  title: "Contact"
+  description: "Open to remote roles and custom web projects."
+  gateHint: "Slide Ferris to reveal my direct channels →"
+  sliderLabel: "Slide Ferris to 100% to verify you are human and reveal contact channels"
+  unlockedHint: "For roles, companies, or formal projects, LinkedIn is the most direct channel."
+  recommendedBadge: "Recommended"
+  resetLabel: "Hide"
+  channels:
+    linkedin:
+      label: "LinkedIn"
+      caption: "Roles, companies, and formal inquiries"
+    discord:
+      label: "Discord"
+      caption: "Direct chat, dev community, and technical talks"
+    bluesky:
+      label: "Bluesky"
+      caption: "Dev networking, Rust journey, and updates"
 language: en

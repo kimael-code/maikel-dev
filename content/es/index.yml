@@ -1,9 +1,9 @@
 seo:
   title: "Maikel Carballo - Desarrollador Web Full Stack & DevOps"
-  description: "Portafolio de Maikel Carballo, Desarrollador Web Full Stack con conocimientos de DevOps y más de 6 años de experiencia en PHP, Laravel, Vue.js, Nuxt, PostgreSQL y Docker."
-  keywords: "Desarrollador Web Full Stack, DevOps, Desarrollador PHP, Desarrollador Laravel, Programador de Venezuela, Maikel Carballo, Vue.js, Inertia.js, PostgreSQL, TypeScript, Nuxt, Docker, CI/CD."
-title: "Maikel Carballo: Desarrollador Web Full Stack y Profesor de Informática"
-description: "Construyendo y desplegando soluciones web robustas, escalables y seguras para optimizar procesos reales. Más de 6 años de experiencia en desarrollo Full Stack (Laravel, Vue.js, Nuxt, PostgreSQL) y automatización DevOps con Docker y CI/CD."
+  description: "Portafolio de Maikel Carballo, Desarrollador Web Full Stack con conocimientos de DevOps y más de 6 años de experiencia en PHP, Laravel, Vue.js, Nuxt, PostgreSQL, Docker y explorando Rust."
+  keywords: "Desarrollador Web Full Stack, DevOps, Desarrollador PHP, Desarrollador Laravel, Rust, Laravel Rust, Programador de Venezuela, Maikel Carballo, Vue.js, Inertia.js, PostgreSQL, TypeScript, Nuxt, Docker, CI/CD."
+title: "Maikel Carballo: Desarrollador Web Full Stack & DevOps"
+description: "Construyendo y desplegando soluciones web robustas, escalables y seguras para optimizar procesos reales. Más de 6 años de experiencia en desarrollo Full Stack (Laravel, Vue.js, Nuxt, PostgreSQL), automatización DevOps con Docker y CI/CD, y explorando Rust."
 hero:
   images:
     - src: /hero/arkeo-1.avif
@@ -31,8 +31,8 @@ hero:
 about:
   title: "Sobre Mí"
   description: |
-    ¡Hola! Soy Maikel Carballo, Desarrollador Web Full Stack con enfoque en prácticas DevOps y Profesor de Informática residenciado en La Guaira, Venezuela.
-    Con más de 6 años de experiencia, diseño, construyo y automatizo el despliegue de aplicaciones web que modernizan procesos operativos, sanean datos heredados y entregan valor real a instituciones y negocios.
+    ¡Hola! Soy Maikel Carballo, Desarrollador Web Full Stack con enfoque en prácticas DevOps residenciado en La Guaira, Venezuela.
+    Con más de 6 años de experiencia —y raíces académicas en la docencia de la informática—, diseño, construyo y automatizo el despliegue de aplicaciones web que modernizan procesos operativos, sanean datos heredados y entregan valor real a instituciones y negocios.
 experience:
   title: "Experiencia Laboral"
   items:
@@ -57,9 +57,25 @@ experience:
         # logo: "i-simple-icons-linear"
         url: "https://une.edu.ve/"
         color: "#9b9b2c"
+now:
+  title: "En el Radar"
+  eyebrow: "Nueva etapa · Camino a Rustacean"
+  command: "laravel new app --rust"
+  description: "Actualmente estoy sumergiéndome en Rust para llevar mi experiencia construyendo sistemas en producción con Laravel, Inertia y Vue hacia una nueva capa de rendimiento y seguridad en memoria, comenzando a explorar Laravel Rust (Tokio + Axum)."
+  focus:
+    - "Fundamentos de Rust (Ownership & Borrowing)"
+    - "Laravel Rust (Beta · Tokio + Axum)"
+    - "Inertia + Vue sobre backend en Rust"
+  ferrisNotes:
+    - "Compilando una nueva etapa: de Laravel PHP + Vue hacia Rust."
+    - "Si pasa el borrow checker, duermes más tranquilo en producción."
+    - "Próxima meta: builds Docker multi-etapa con binarios Rust ultraligeros."
+  link:
+    label: "Explorar Laravel Rust"
+    to: "https://laravel.com/rust"
 stack:
   title: "Mi Stack Principal"
-  description: "Las tecnologías centrales que utilizo para dar vida a proyectos modernos y robustos."
+  description: "Las tecnologías centrales que utilizo en producción y la nueva frontera que estoy explorando."
   items:
     - name: "Laravel"
       icon: "i-simple-icons-laravel"
@@ -82,6 +98,11 @@ stack:
     - name: "Docker"
       icon: "i-simple-icons-docker"
       color: "#2496ED"
+    - name: "Rust"
+      icon: "i-simple-icons-rust"
+      color: "#CE422B"
+      badge: "Explorando"
+      highlight: true
 faq:
   title: "Preguntas Frecuentes"
   description: "Respuestas claras sobre mis servicios, experiencia técnica y modalidades de trabajo."
@@ -108,4 +129,22 @@ faq:
         - label: "¿Cómo integras la Inteligencia Artificial en tu flujo de ingeniería?"
           content: |
             Utilizo **IA Agéntica** como copiloto de ingeniería para acelerar el análisis de código, la escritura de pruebas automatizadas, la refactorización, el *debugging* y la documentación técnica. Todas las decisiones de arquitectura, modelado de datos, seguridad y lógica de negocio pasan estrictamente por mi validación profesional.
+contact:
+  title: "Contacto"
+  description: "Disponible para oportunidades remotas y proyectos web a medida."
+  gateHint: "Desliza a Ferris para revelar mis canales directos →"
+  sliderLabel: "Desliza a Ferris hasta el 100% para verificar que eres humano y revelar los canales de contacto"
+  unlockedHint: "Para oportunidades laborales o proyectos formales, LinkedIn es la vía más directa."
+  recommendedBadge: "Recomendado"
+  resetLabel: "Ocultar"
+  channels:
+    linkedin:
+      label: "LinkedIn"
+      caption: "Oportunidades laborales, empresas y contacto formal"
+    discord:
+      label: "Discord"
+      caption: "Conversaciones directas, comunidad y consultas técnicas"
+    bluesky:
+      label: "Bluesky"
+      caption: "Networking dev, aprendizajes en Rust y novedades"
 language: es

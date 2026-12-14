@@ -1,19 +1,21 @@
 seo:
   title: "Sobre Maikel Carballo | Desarrollador Full Stack & DevOps"
-  description: "Conoce a Maikel Carballo, Desarrollador Web Full Stack, Analista de Sistemas y Profesor de Informática con más de 6 años creando soluciones con Laravel, Vue.js, PostgreSQL y Docker."
-  keywords: "experiencia, biografía, desarrollador full stack, devops, analista de sistemas, profesor informática, laravel, vue, docker, gitlab ci"
+  description: "Conoce a Maikel Carballo, Desarrollador Web Full Stack y Analista de Sistemas con enfoque DevOps y más de 6 años creando soluciones con Laravel, Vue.js, PostgreSQL, Docker y explorando Rust."
+  keywords: "experiencia, biografía, desarrollador full stack, devops, analista de sistemas, laravel, vue, docker, gitlab ci, rust, laravel rust"
 title: Sobre Mí
-description: Desarrollador Web Full Stack con enfoque DevOps, Analista de Sistemas y Profesor de Informática.
+description: Desarrollador Web Full Stack con enfoque DevOps y Analista de Sistemas.
 intro: |
-  ¡Hola! Soy Maikel Carballo, un apasionado Desarrollador Web Full Stack con conocimientos de DevOps y Profesor de Informática residenciado en La Guaira, Venezuela. Mi objetivo principal es construir software de alta calidad que no solo cumpla con los requisitos técnicos, sino que también agilice los procesos operativos y entregue valor real a las organizaciones y negocios.
+  ¡Hola! Soy Maikel Carballo, Desarrollador Web Full Stack con enfoque en prácticas DevOps residenciado en La Guaira, Venezuela. Mi objetivo principal es construir software de alta calidad que no solo cumpla con los requisitos técnicos, sino que también agilice los procesos operativos y entregue valor real a las organizaciones y negocios.
 
-  ### El Ingeniero de Software y Profesor
+  ### Trayectoria Técnica y Raíces Docentes
 
   Con una trayectoria de más de seis años en desarrollo de software, he tenido el privilegio de diseñar, construir y mantener sistemas críticos en el sector público venezolano. Desde 2021 me desempeño como Analista de Sistemas en una institución financiera pública, donde he liderado el desarrollo de plataformas internas para la administración integral de riesgos operacionales, la gestión de eventos institucionales y la coordinación de procesos de liquidación financiera y certificaciones laborales.
 
-  En este rol he abordado retos complejos de ingeniería del mundo real: desde la migración de sistemas de escritorio heredados (Visual Basic 6 y SQL Server 2005) hacia aplicaciones web modernas sobre **PostgreSQL** —implementando asistentes de depuración progresiva de datos bajo la filosofía **Strangler Fig** para sanear bases de datos históricas altamente inconsistentes—, hasta la resolución de incidencias críticas en sistemas ERP de terceros.
+  En este rol he abordado retos complejos del mundo real: desde la migración de sistemas de escritorio heredados (Visual Basic 6 y SQL Server 2005) hacia aplicaciones web modernas sobre **PostgreSQL** —implementando asistentes de depuración progresiva de datos bajo la filosofía **Strangler Fig** para sanear bases de datos históricas altamente inconsistentes—, hasta la resolución de incidencias críticas en sistemas ERP de terceros.
 
-  Para elevar la calidad y velocidad de entrega del equipo, creé un *starter kit* corporativo interno basado en **Laravel, Inertia.js, Vue.js, TypeScript y Tailwind CSS** alineado a las políticas institucionales, e implementé la automatización de despliegues mediante **Docker, Nginx, Container Registry y pipelines CI/CD en GitLab self-hosted con GitLab Runners**. Previamente me desempeñé como Analista Programador y cultivé mi vocación docente como Profesor de Programación en la Universidad Nueva Esparta (UNE), experiencia que fortalece mi capacidad para comunicar conceptos técnicos con claridad y estructurar soluciones mantenibles.
+  Para elevar la calidad y velocidad de entrega del equipo, creé un *starter kit* corporativo interno basado en **Laravel, Inertia.js, Vue.js, TypeScript y Tailwind CSS** alineado a las políticas institucionales, e implementé la automatización de despliegues mediante **Docker, Nginx, Container Registry y pipelines CI/CD en GitLab self-hosted con GitLab Runners**. Actualmente estoy ampliando mi perfil hacia **Rust** y **Laravel Rust** para llevar mi experiencia web hacia ecosistemas de alto rendimiento y seguridad en memoria.
+
+  Mi formación universitaria como **Profesor en Informática** (Instituto Pedagógico de Caracas – UPEL) y mis años previos como docente de programación en la Universidad Nueva Esparta (UNE) —aunque hoy ya no ejerzo la docencia— siguen siendo una ventaja diferenciadora en mi día a día: me permiten comunicar conceptos técnicos con claridad, documentar mejor y estructurar código verdaderamente mantenible.
 stack:
   content: |
     ### Herramientas y Tecnologías
@@ -41,6 +43,11 @@ stack:
     - name: "Docker"
       icon: "i-simple-icons-docker"
       color: "#2496ED"
+    - name: "Rust"
+      icon: "i-simple-icons-rust"
+      color: "#CE422B"
+      badge: "Explorando"
+      highlight: true
     - name: "Nginx"
       icon: "i-simple-icons-nginx"
       color: "#009639"
@@ -78,7 +85,7 @@ personal: |
 
   Fuera del código soy un ser humano familiar y felizmente acompañado 💞. Cuando no estoy programando, podrías encontrarme jugando Dragonheir: Silent Gods 🎮, escuchando buena música 🎵 o capturando momentos con la cámara 📸.
 
-  Gracias por interesarte en mi camino profesional. Si crees que mi experiencia y enfoque pueden ayudarte a materializar tu próxima gran idea o resolver un reto técnico complejo, ¡estaré encantado de [conversar](https://bsky.app/profile/maikel-dev.bsky.social)! No olvides echar un vistazo a mis [proyectos](/es/projects).
+  Gracias por interesarte en mi camino profesional. Si crees que mi experiencia y enfoque pueden ayudarte a materializar tu próxima gran idea o resolver un reto técnico complejo, ¡estaré encantado de [conversar](/es#contact)! No olvides echar un vistazo a mis [proyectos](/es/projects).
 
   Si mi trabajo o mis proyectos te han sido de ayuda, ¡puedes apoyarme [invitándome a un café en Ko-fi](https://ko-fi.com/maikelcarballo)! Tu apoyo me motiva a seguir creando software de alta calidad. ☕🚀
 images:

@@ -31,39 +31,61 @@ defineProps<{
       </a>
     </template>
     <template #description>
-      <div class="flex flex-col gap-2">
-        <Motion
+      <ol class="relative border-s border-default/80 ms-1.5 ps-5 space-y-5 mt-1">
+        <li
           v-for="(experience, index) in page.experience.items"
           :key="index"
-          :initial="{ opacity: 0, transform: 'translateY(20px)' }"
-          :while-in-view="{ opacity: 1, transform: 'translateY(0)' }"
-          :transition="{ delay: 0.4 + 0.2 * index }"
-          :in-view-options="{ once: true }"
-          class="text-muted flex items-center text-nowrap gap-2"
+          class="relative min-w-0"
         >
-          <p class="font-mono text-xs text-muted tracking-tight">
-            {{ experience.date }}
-          </p>
-          <USeparator />
-          <ULink
-            class="flex items-center gap-1.5 group"
-            :to="experience.company.url"
-            target="_blank"
-            rel="noopener noreferrer"
+          <span
+            aria-hidden="true"
+            class="absolute -start-[25.5px] top-1 flex size-2.5 items-center justify-center"
           >
-            <span class="text-sm">
-              {{ experience.position }}
-            </span>
-            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium border border-default bg-elevated/60 text-highlighted group-hover:border-primary/40 transition-colors">
-              <span
-                class="size-2 rounded-full shrink-0"
-                :style="{ backgroundColor: experience.company.color }"
-              />
-              {{ experience.company.name }}
-            </span>
-          </ULink>
-        </Motion>
-      </div>
+            <span
+              v-if="index === 0"
+              class="absolute inline-flex size-full rounded-full opacity-50 animate-ping"
+              :style="{ backgroundColor: experience.company.color }"
+            />
+            <span
+              class="relative inline-flex size-2.5 rounded-full ring-3 ring-bg"
+              :style="{ backgroundColor: experience.company.color }"
+            />
+          </span>
+
+          <Motion
+            :initial="{ opacity: 0, transform: 'translateY(14px)' }"
+            :while-in-view="{ opacity: 1, transform: 'translateY(0)' }"
+            :transition="{ delay: 0.15 + 0.12 * index }"
+            :in-view-options="{ once: true }"
+            class="flex flex-col items-start gap-1.5 min-w-0"
+          >
+            <p class="font-mono text-xs text-muted tracking-tight leading-none">
+              {{ experience.date }}
+            </p>
+            <ULink
+              class="inline-flex flex-wrap items-center gap-x-2 gap-y-1.5 group max-w-full text-left"
+              :to="experience.company.url"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="text-sm font-medium text-highlighted group-hover:text-primary transition-colors">
+                {{ experience.position }}
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-mono font-medium border border-default bg-elevated/60 text-highlighted group-hover:border-primary/40 transition-colors">
+                <span
+                  class="size-1.5 rounded-full shrink-0"
+                  :style="{ backgroundColor: experience.company.color }"
+                />
+                <span>{{ experience.company.name }}</span>
+                <UIcon
+                  name="i-lucide-arrow-up-right"
+                  class="size-3 text-muted group-hover:text-primary transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 shrink-0"
+                />
+              </span>
+            </ULink>
+          </Motion>
+        </li>
+      </ol>
     </template>
   </UPageSection>
 </template>

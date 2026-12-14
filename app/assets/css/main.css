@@ -21,6 +21,12 @@
   --color-primary-950: var(--color-lime-950);
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 :root,
 .light {
   --ui-container: var(--container-4xl);

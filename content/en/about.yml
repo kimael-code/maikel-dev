@@ -1,19 +1,21 @@
 seo:
   title: "About Maikel Carballo | Full Stack Developer & DevOps"
-  description: "Learn more about Maikel Carballo, a Full Stack Web Developer, Systems Analyst, and IT Professor with over 6 years of experience in Laravel, Vue.js, PostgreSQL, and Docker."
-  keywords: "biography, background, experience, full stack developer, devops, systems analyst, it professor, laravel, vue, docker, gitlab ci"
+  description: "Learn more about Maikel Carballo, a Full Stack Web Developer and Systems Analyst with a DevOps focus and over 6 years of experience in Laravel, Vue.js, PostgreSQL, Docker, and exploring Rust."
+  keywords: "biography, background, experience, full stack developer, devops, systems analyst, laravel, vue, docker, gitlab ci, rust, laravel rust"
 title: About Me
-description: Full Stack Web Developer with a DevOps focus, Systems Analyst, and IT Professor.
+description: Full Stack Web Developer with a DevOps focus & Systems Analyst.
 intro: |
-  Hello! I'm Maikel Carballo, a passionate Full Stack Web Developer with DevOps expertise and IT Professor based in La Guaira, Venezuela. My main goal is to build high-quality software that not only meets technical requirements, but also streamlines operational workflows and delivers real value to organizations and businesses.
+  Hello! I'm Maikel Carballo, a Full Stack Web Developer with a DevOps focus based in La Guaira, Venezuela. My main goal is to build high-quality software that not only meets technical requirements, but also streamlines operational workflows and delivers real value to organizations and businesses.
 
-  ### The Software Engineer & Professor
+  ### Technical Journey & Teaching Roots
 
   With a track record of over six years in software development, I have had the privilege of designing, building, and maintaining mission-critical systems in the Venezuelan public sector. Since 2021, I have served as a Systems Analyst at a public financial institution, leading the development of internal platforms for comprehensive operational risk management, institutional event coordination, and financial liquidation workflows including employment certification management.
 
-  In this role, I have tackled complex real-world engineering challenges: from migrating legacy desktop applications (Visual Basic 6 and SQL Server 2005) to modern web platforms backed by **PostgreSQL**—implementing guided data-scrubbing assistants following the **Strangler Fig** philosophy to clean up highly inconsistent historical databases—to debugging and stabilizing complex third-party ERP systems.
+  In this role, I have tackled complex real-world challenges: from migrating legacy desktop applications (Visual Basic 6 and SQL Server 2005) to modern web platforms backed by **PostgreSQL**—implementing guided data-scrubbing assistants following the **Strangler Fig** philosophy to clean up highly inconsistent historical databases—to debugging and stabilizing complex third-party ERP systems.
 
-  To standardize development and accelerate delivery, I built an internal corporate starter kit powered by **Laravel, Inertia.js, Vue.js, TypeScript, and Tailwind CSS** tailored to institutional policies, and implemented automated deployment workflows using **Docker, Nginx, Container Registry, and self-hosted GitLab CI/CD pipelines with GitLab Runners**. Previously, I worked as a Programmer Analyst and cultivated my passion for teaching as a Programming Professor at Universidad Nueva Esparta (UNE)—an experience that sharpens my ability to communicate technical concepts clearly and design maintainable architectures.
+  To standardize development and accelerate delivery, I built an internal corporate starter kit powered by **Laravel, Inertia.js, Vue.js, TypeScript, and Tailwind CSS** tailored to institutional policies, and implemented automated deployment workflows using **Docker, Nginx, Container Registry, and self-hosted GitLab CI/CD pipelines with GitLab Runners**. Currently, I am expanding my skill set into **Rust** and **Laravel Rust** to bring my web development experience into high-performance, memory-safe ecosystems.
+
+  My academic background in Computer Science Education (UPEL – Instituto Pedagógico de Caracas) and my earlier years teaching programming at Universidad Nueva Esparta (UNE)—while no longer my active career—remain a daily superpower: they sharpen how clearly I communicate technical ideas, write documentation, and design maintainable architectures.
 stack:
   content: |
     ### Tools & Technologies
@@ -41,6 +43,11 @@ stack:
     - name: "Docker"
       icon: "i-simple-icons-docker"
       color: "#2496ED"
+    - name: "Rust"
+      icon: "i-simple-icons-rust"
+      color: "#CE422B"
+      badge: "Learning"
+      highlight: true
     - name: "Nginx"
       icon: "i-simple-icons-nginx"
       color: "#009639"
@@ -78,7 +85,7 @@ personal: |
 
   Beyond the code, I'm a family-oriented person and happily partnered 💞. When I'm not programming, you might find me playing Dragonheir: Silent Gods 🎮, listening to good music 🎵, or capturing moments with my camera 📸.
 
-  Thank you for taking an interest in my professional journey. If you feel my experience and approach can help bring your next big idea to life or solve a complex technical challenge, I'd love to [chat](https://bsky.app/profile/maikel-dev.bsky.social)! Don't forget to take a look at my [projects](/projects).
+  Thank you for taking an interest in my professional journey. If you feel my experience and approach can help bring your next big idea to life or solve a complex technical challenge, I'd love to [chat](/#contact)! Don't forget to take a look at my [projects](/projects).
 
   If my work or projects have been helpful to you, feel free to support me by [buying me a coffee on Ko-fi](https://ko-fi.com/maikelcarballo)! Your support fuels my passion for building high-quality software. ☕🚀
 images:

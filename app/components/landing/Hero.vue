@@ -129,7 +129,7 @@ const titleParts = computed(() => {
             variant="ghost"
             class="gap-2 rounded-full border px-4 py-1.5 font-mono text-xs sm:text-sm"
             :class="global.available ? 'border-success/30 bg-success/10 hover:bg-success/15 shadow-[0_0_20px_-6px_var(--color-green-500)]' : 'border-error/30 bg-error/10 hover:bg-error/15'"
-            :to="global.available ? global.meetingLink : ''"
+            :to="global.available ? '#contact' : ''"
             :label="global.available ? $t('Available for new projects') : $t('Not available at the moment')"
           >
             <template #leading>
