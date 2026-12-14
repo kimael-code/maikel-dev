@@ -13,6 +13,21 @@ if (!page.value) {
   })
 }
 
+const { data: allProjects } = await useAsyncData(`home-projects-${locale.value}`, () => {
+  return queryCollection('projects')
+    .where('language', '=', locale.value)
+    .order('date', 'DESC')
+    .all()
+})
+
+const featuredProjects = computed(() => {
+  const list = allProjects.value ?? []
+  const flagged = list.filter(project => project.featured)
+  return (flagged.length ? flagged : list).slice(0, 3)
+})
+
+const totalProjectsCount = computed(() => allProjects.value?.length ?? 0)
+
 useSeoMeta({
   title: () => page.value?.seo?.title || page.value?.title,
   ogTitle: () => page.value?.seo?.title || page.value?.title,
@@ -32,6 +47,12 @@ useSeoMeta({
       <LandingAbout :page />
       <LandingWorkExperience :page />
     </UPageSection>
+    <LandingFeaturedProjects
+      v-if="page.featuredProjects && featuredProjects.length"
+      :section="page.featuredProjects"
+      :projects="featuredProjects"
+      :total-count="totalProjectsCount"
+    />
     <LandingRustJourney
       v-if="page.now"
       :now="page.now"
@@ -63,7 +84,6 @@ useSeoMeta({
       </template>
       <LandingStack :items="page.stack.items" />
     </UPageSection>
-    <LandingFAQ :page />
     <LandingContactGate
       v-if="page.contact"
       :contact="page.contact"

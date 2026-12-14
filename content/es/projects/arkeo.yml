@@ -4,4 +4,5 @@ image: /hero/arkeo-1.avif
 url: "https://arkeofinanciero.vercel.app"
 tags: ["nuxt", "better-auth", "drizzle", "turso", "tailwind", "i18n", "echarts"]
 date: 2026-02-18
+featured: true
 language: "es"

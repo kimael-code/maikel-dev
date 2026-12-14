@@ -4,30 +4,6 @@ seo:
   keywords: "Full Stack Web Developer, DevOps, PHP Developer, Laravel Developer, Rust, Laravel Rust, Venezuela Programmer, Maikel Carballo, Vue.js, Inertia.js, PostgreSQL, TypeScript, Nuxt, Docker, CI/CD."
 title: "Maikel Carballo: Full Stack Web Developer & DevOps"
 description: "Building and deploying robust, scalable, and secure web solutions to optimize real-world processes. Over 6 years of experience in Full Stack development (Laravel, Vue.js, Nuxt, PostgreSQL), DevOps automation with Docker and CI/CD, and exploring Rust."
-hero:
-  images:
-    - src: /hero/arkeo-1.avif
-      alt: "Arkeo Financiero - Dashboard"
-    - src: /hero/arkeo-2.avif
-      alt: "Arkeo Financiero - Analysis"
-    - src: /hero/gedezmp-1.avif
-      alt: "ZMP File Generator"
-    - src: /hero/mi-admin-usuarios-1.avif
-      alt: "User Management Dashboard"
-    - src: /hero/scbmk-1.avif
-      alt: "SCBMK Control System"
-    - src: /hero/participacion-nuxt.avif
-      alt: "Participation Nuxt"
-    - src: /hero/infra-roble-terminal-1.avif
-      alt: "Roble Docker Infrastructure"
-    - src: /hero/infra-roble-terminal-2.avif
-      alt: "Roble Installation Script"
-    - src: /hero/cuenta-casos-1.avif
-      alt: "CuentaCasos Dashboard"
-    - src: /hero/cuenta-casos-2.avif
-      alt: "CuentaCasos TallyMarks"
-    - src: /hero/status-contable-1.avif
-      alt: "Income and Expense Tracker"
 about:
   title: "About Me"
   description: |
@@ -57,6 +33,10 @@ experience:
         # logo: "i-simple-icons-linear"
         url: "https://une.edu.ve/"
         color: "#9b9b2c"
+featuredProjects:
+  title: "Featured Projects"
+  description: "Three flagship projects spanning Full Stack web apps, Laravel + Vue architecture, and Docker infrastructure."
+  viewAllLabel: "View all"
 now:
   title: "On My Radar"
   eyebrow: "Next chapter · Becoming a Rustacean"
@@ -103,32 +83,6 @@ stack:
       color: "#CE422B"
       badge: "Learning"
       highlight: true
-faq:
-  title: Frequently Asked Questions
-  description: Clear answers about my services, technical background, and work models.
-  categories:
-    - title: Services & Work Models
-      questions:
-        - label: What solutions and services do you offer?
-          content: |
-            I design, develop, and deploy end-to-end custom web applications and systems: from tailored tools for small businesses, entrepreneurs, and SMBs (income and expense tracking, administrative workflows, case or inventory tracking, and reporting dashboards) to internal institutional platforms, migrating legacy desktop applications to the web, and containerizing environments. I also advise clients on the most cost-effective deployment strategy for their budget—from repurposing local hardware with Linux (Ubuntu/Debian) and Docker to VPS hosting or cloud platforms like Vercel.
-        - label: What is your methodology for new projects or legacy systems?
-          content: |
-            For greenfield projects, I apply **Spec Driven Development (SDD)** within an agile **Scrum** framework, turning business requirements into clear technical specifications and iterative releases. When modernizing legacy systems (such as migrating Visual Basic 6 and SQL Server 2005 desktop applications to PostgreSQL), I implement progressive data-scrubbing workflows inspired by the **Strangler Fig** pattern—using guided data-cleaning assistants to resolve historical inconsistencies even when organizational constraints require preserving the original database structure.
-        - label: What work arrangements or engagement models are you looking for?
-          content: |
-            I am available under two main models: **1) Remote roles** (Full-Time or Contractor) joining national or international engineering teams as a Full Stack Developer with a DevOps focus, and **2) Project-based custom web development** for businesses, startups, or organizations looking to digitize and automate their internal operations.
-    - title: "Tech Stack, DevOps & Workflow"
-      questions:
-        - label: "What is your core technology stack?"
-          content: |
-            My core stack combines **Laravel, Nuxt, Vue.js, Inertia.js, TypeScript, and Tailwind CSS**, backed by **PostgreSQL and Redis** for the data layer and **Docker + Nginx on Linux** for infrastructure. I also have hands-on experience maintaining, debugging, and extending existing systems built with **Yii2, CodeIgniter, React**, and third-party ERP platforms. You can explore the full list in my [About Me](/about) section.
-        - label: "What hands-on experience do you have with DevOps and CI/CD automation?"
-          content: |
-            I have designed and implemented end-to-end **CI/CD pipelines on self-hosted GitLab instances using GitLab Runners** across multiple production systems. My pipelines automate static analysis and code style checks (**Laravel Pint, PHPStan, vue-tsc**), automated **Pest** test suites in isolated ephemeral **Docker Compose** environments, semantic auto-versioning, multi-stage Docker image builds (`app` + `Nginx`) pushed to a private **Container Registry**, and remote SSH deployments to QA and production servers.
-        - label: "How do you integrate Artificial Intelligence into your engineering workflow?"
-          content: |
-            I use **Agentic AI** as an engineering copilot to accelerate code analysis, automated test authoring, refactoring, debugging, and technical documentation. Every architectural decision, data model, security policy, and business rule is strictly reviewed and validated under my professional judgment.
 contact:
   title: "Contact"
   description: "Open to remote roles and custom web projects."

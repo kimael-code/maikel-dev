@@ -1,16 +1,16 @@
 <script setup lang="ts">
-import type { IndexCollectionItem } from '@nuxt/content'
+import type { AboutCollectionItem } from '@nuxt/content'
 
 const props = defineProps<{
-  page: IndexCollectionItem
+  faq: NonNullable<AboutCollectionItem['faq']>
 }>()
 
 const items = computed(() => {
-  return props.page.faq?.categories.map((faq) => {
+  return props.faq.categories.map((category) => {
     return {
-      label: faq.title,
-      key: faq.title.toLowerCase(),
-      questions: faq.questions
+      label: category.title,
+      key: category.title.toLowerCase(),
+      questions: category.questions
     }
   })
 })
@@ -27,10 +27,10 @@ const ui = {
 <template>
   <UPageSection
     id="faq"
-    :description="page.faq.description"
+    :description="faq.description"
     class="scroll-mt-24"
     :ui="{
-      container: 'px-0 pt-0! gap-4 sm:gap-4',
+      container: 'pt-0! gap-4 sm:gap-4',
       title: 'text-left text-xl sm:text-xl lg:text-2xl font-medium',
       description: 'text-left text-pretty mt-2 text-sm sm:text-md lg:text-sm text-muted'
     }"
@@ -46,7 +46,7 @@ const ui = {
             class="size-4 shrink-0"
           />
         </span>
-        {{ page.faq.title }}
+        {{ faq.title }}
       </a>
     </template>
     <UTabs

@@ -36,6 +36,21 @@ const createSeoSchema = () =>
     })
     .optional()
 
+const createFaqSchema = () =>
+  createBaseSchema().extend({
+    categories: z.array(
+      z.object({
+        title: z.string().nonempty(),
+        questions: z.array(
+          z.object({
+            label: z.string().nonempty(),
+            content: z.string().nonempty()
+          })
+        )
+      })
+    )
+  })
+
 export default defineContentConfig({
   collections: {
     index: defineCollection({
@@ -43,11 +58,20 @@ export default defineContentConfig({
       source: [{ include: 'en/index.yml' }, { include: 'es/index.yml' }],
       schema: z.object({
         seo: createSeoSchema(),
-        hero: z.object({
-          links: z.array(createButtonSchema()),
-          images: z.array(createImageSchema())
-        }),
+        hero: z
+          .object({
+            links: z.array(createButtonSchema()).optional(),
+            images: z.array(createImageSchema()).optional()
+          })
+          .optional(),
         about: createBaseSchema(),
+        featuredProjects: z
+          .object({
+            title: z.string(),
+            description: z.string(),
+            viewAllLabel: z.string()
+          })
+          .optional(),
         stack: z
           .object({
             title: z.string(),
@@ -92,19 +116,6 @@ export default defineContentConfig({
             })
           )
         }),
-        faq: createBaseSchema().extend({
-          categories: z.array(
-            z.object({
-              title: z.string().nonempty(),
-              questions: z.array(
-                z.object({
-                  label: z.string().nonempty(),
-                  content: z.string().nonempty()
-                })
-              )
-            })
-          )
-        }),
         contact: z
           .object({
             title: z.string(),
@@ -146,6 +157,7 @@ export default defineContentConfig({
         url: z.string().nonempty(),
         tags: z.array(z.string()),
         date: z.date(),
+        featured: z.boolean().optional(),
         language: z.enum(['en', 'es'])
       })
     }),
@@ -179,6 +191,7 @@ export default defineContentConfig({
             )
           })
           .optional(),
+        faq: createFaqSchema().optional(),
         images: z.array(createImageSchema()),
         language: z.enum(['en', 'es'])
       })
