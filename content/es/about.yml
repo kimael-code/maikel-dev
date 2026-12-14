@@ -1,19 +1,21 @@
 seo:
   title: "Sobre Maikel Carballo | Desarrollador Full Stack & DevOps"
-  description: "Conoce a Maikel Carballo, Desarrollador Web Full Stack, Analista de Sistemas y Profesor de Informática con más de 6 años creando soluciones con Laravel, Vue.js, PostgreSQL y Docker."
-  keywords: "experiencia, biografía, desarrollador full stack, devops, analista de sistemas, profesor informática, laravel, vue, docker, gitlab ci"
+  description: "Conoce a Maikel Carballo, Desarrollador Web Full Stack y Analista de Sistemas con enfoque DevOps y más de 6 años creando soluciones con Laravel, Vue.js, PostgreSQL, Docker y explorando Rust."
+  keywords: "experiencia, biografía, desarrollador full stack, devops, analista de sistemas, laravel, vue, docker, gitlab ci, rust, laravel rust"
 title: Sobre Mí
-description: Desarrollador Web Full Stack con enfoque DevOps, Analista de Sistemas y Profesor de Informática.
+description: Desarrollador Web Full Stack con enfoque DevOps y Analista de Sistemas.
 intro: |
-  ¡Hola! Soy Maikel Carballo, un apasionado Desarrollador Web Full Stack con conocimientos de DevOps y Profesor de Informática residenciado en La Guaira, Venezuela. Mi objetivo principal es construir software de alta calidad que no solo cumpla con los requisitos técnicos, sino que también agilice los procesos operativos y entregue valor real a las organizaciones y negocios.
+  ¡Hola! Soy Maikel Carballo, Desarrollador Web Full Stack con enfoque en prácticas DevOps residenciado en La Guaira, Venezuela. Mi objetivo principal es construir software de alta calidad que no solo cumpla con los requisitos técnicos, sino que también agilice los procesos operativos y entregue valor real a las organizaciones y negocios.
 
-  ### El Ingeniero de Software y Profesor
+  ### Trayectoria Técnica y Raíces Docentes
 
   Con una trayectoria de más de seis años en desarrollo de software, he tenido el privilegio de diseñar, construir y mantener sistemas críticos en el sector público venezolano. Desde 2021 me desempeño como Analista de Sistemas en una institución financiera pública, donde he liderado el desarrollo de plataformas internas para la administración integral de riesgos operacionales, la gestión de eventos institucionales y la coordinación de procesos de liquidación financiera y certificaciones laborales.
 
-  En este rol he abordado retos complejos de ingeniería del mundo real: desde la migración de sistemas de escritorio heredados (Visual Basic 6 y SQL Server 2005) hacia aplicaciones web modernas sobre **PostgreSQL** —implementando asistentes de depuración progresiva de datos bajo la filosofía **Strangler Fig** para sanear bases de datos históricas altamente inconsistentes—, hasta la resolución de incidencias críticas en sistemas ERP de terceros.
+  En este rol he abordado retos complejos del mundo real: desde la migración de sistemas de escritorio heredados (Visual Basic 6 y SQL Server 2005) hacia aplicaciones web modernas sobre **PostgreSQL** —implementando asistentes de depuración progresiva de datos bajo la filosofía **Strangler Fig** para sanear bases de datos históricas altamente inconsistentes—, hasta la resolución de incidencias críticas en sistemas ERP de terceros.
 
-  Para elevar la calidad y velocidad de entrega del equipo, creé un *starter kit* corporativo interno basado en **Laravel, Inertia.js, Vue.js, TypeScript y Tailwind CSS** alineado a las políticas institucionales, e implementé la automatización de despliegues mediante **Docker, Nginx, Container Registry y pipelines CI/CD en GitLab self-hosted con GitLab Runners**. Previamente me desempeñé como Analista Programador y cultivé mi vocación docente como Profesor de Programación en la Universidad Nueva Esparta (UNE), experiencia que fortalece mi capacidad para comunicar conceptos técnicos con claridad y estructurar soluciones mantenibles.
+  Para elevar la calidad y velocidad de entrega del equipo, creé un *starter kit* corporativo interno basado en **Laravel, Inertia.js, Vue.js, TypeScript y Tailwind CSS** alineado a las políticas institucionales, e implementé la automatización de despliegues mediante **Docker, Nginx, Container Registry y pipelines CI/CD en GitLab self-hosted con GitLab Runners**. Actualmente estoy ampliando mi perfil hacia **Rust** y **Laravel Rust** para llevar mi experiencia web hacia ecosistemas de alto rendimiento y seguridad en memoria.
+
+  Mi formación universitaria como **Profesor en Informática** (Instituto Pedagógico de Caracas – UPEL) y mis años previos como docente de programación en la Universidad Nueva Esparta (UNE) —aunque hoy ya no ejerzo la docencia— siguen siendo una ventaja diferenciadora en mi día a día: me permiten comunicar conceptos técnicos con claridad, documentar mejor y estructurar código verdaderamente mantenible.
 stack:
   content: |
     ### Herramientas y Tecnologías
@@ -41,6 +43,11 @@ stack:
     - name: "Docker"
       icon: "i-simple-icons-docker"
       color: "#2496ED"
+    - name: "Rust"
+      icon: "i-simple-icons-rust"
+      color: "#CE422B"
+      badge: "Explorando"
+      highlight: true
     - name: "Nginx"
       icon: "i-simple-icons-nginx"
       color: "#009639"
@@ -73,12 +80,38 @@ stack:
     - name: "VS Code"
       icon: "i-simple-icons-visualstudiocode"
       color: "#007ACC"
+faq:
+  title: "Preguntas Frecuentes"
+  description: "Respuestas claras sobre mis servicios, experiencia técnica y modalidades de trabajo."
+  categories:
+    - title: "Servicios y Modalidades"
+      questions:
+        - label: "¿Qué soluciones y servicios ofreces?"
+          content: |
+            Diseño, desarrollo y despliego aplicaciones y sistemas web a medida de principio a fin: desde soluciones para negocios, emprendimientos y PYMES (control de ingresos y egresos, gestión administrativa, seguimiento de casos o inventarios y paneles de reportes) hasta sistemas internos institucionales, migración de aplicaciones de escritorio heredadas (*legacy*) hacia la web y contenedorización de entornos. Además, asesoro sobre la mejor alternativa de despliegue según el presupuesto del proyecto: desde reutilizar hardware local con Linux (Ubuntu/Debian) y Docker hasta servidores VPS o plataformas en la nube como Vercel.
+        - label: "¿Cuál es tu metodología para proyectos nuevos o sistemas legacy?"
+          content: |
+            En desarrollos desde cero aplico **Spec Driven Development (SDD)** dentro de un marco ágil (**Scrum**), transformando requerimientos de negocio en especificaciones técnicas precisas y entregas iterativas. En la modernización de sistemas *legacy* (como migraciones desde Visual Basic 6 y SQL Server hacia PostgreSQL), implemento estrategias de saneamiento progresivo basadas en el patrón **Strangler Fig** y asistentes interactivos de depuración de datos, permitiendo limpiar inconsistencias históricas incluso cuando por restricciones operativas debe conservarse la estructura de datos original.
+        - label: "¿Qué modalidades de trabajo o contratación buscas?"
+          content: |
+            Estoy disponible en dos modalidades principales: **1) Incorporación remota** (Full-Time o Contractor) en equipos de desarrollo nacionales o internacionales como Desarrollador Full Stack con enfoque DevOps, y **2) Desarrollo de sistemas web a medida por proyecto** para comercios, emprendimientos o empresas que necesiten digitalizar y automatizar sus operaciones.
+    - title: "Tecnologías, DevOps y Flujo"
+      questions:
+        - label: "¿Cuál es tu stack tecnológico principal?"
+          content: |
+            Mi stack principal integra **Laravel, Nuxt, Vue.js, Inertia.js, TypeScript y Tailwind CSS**, respaldado por **PostgreSQL y Redis** en la capa de datos y **Docker + Nginx sobre Linux** en infraestructura, mientras amplío mi camino hacia **Rust** y **Laravel Rust**. También cuento con experiencia dando soporte, corrigiendo incidencias y evolucionando sistemas construidos en **Yii2, CodeIgniter, React** y plataformas tipo ERP de terceros. Puedes ver el listado completo justo arriba en esta misma página.
+        - label: "¿Qué experiencia práctica tienes en DevOps y automatización CI/CD?"
+          content: |
+            He diseñado e implementado flujos completos de **CI/CD en instancias self-hosted de GitLab con GitLab Runners** para múltiples sistemas en producción. Mis pipelines automatizan el análisis estático y de estilo (**Laravel Pint, PHPStan, vue-tsc**), la ejecución de pruebas con **Pest** en entornos efímeros aislados con **Docker Compose**, el versionado semántico automático, la construcción de imágenes multi-etapa (`app` + `Nginx`) en **Container Registry** privado y el despliegue remoto vía SSH hacia entornos de QA y producción.
+        - label: "¿Cómo integras la Inteligencia Artificial en tu flujo de desarrollo?"
+          content: |
+            Utilizo **IA Agéntica** como copiloto de desarrollo para acelerar el análisis de código, la escritura de pruebas automatizadas, la refactorización, el *debugging* y la documentación técnica. Todas las decisiones de arquitectura, modelado de datos, seguridad y lógica de negocio pasan estrictamente por mi validación profesional.
 personal: |
   ### Más Allá de la Pantalla
 
   Fuera del código soy un ser humano familiar y felizmente acompañado 💞. Cuando no estoy programando, podrías encontrarme jugando Dragonheir: Silent Gods 🎮, escuchando buena música 🎵 o capturando momentos con la cámara 📸.
 
-  Gracias por interesarte en mi camino profesional. Si crees que mi experiencia y enfoque pueden ayudarte a materializar tu próxima gran idea o resolver un reto técnico complejo, ¡estaré encantado de [conversar](https://bsky.app/profile/maikel-dev.bsky.social)! No olvides echar un vistazo a mis [proyectos](/es/projects).
+  Gracias por interesarte en mi camino profesional. Si crees que mi experiencia y enfoque pueden ayudarte a materializar tu próxima gran idea o resolver un reto técnico complejo, ¡estaré encantado de [conversar](/es#contact)! No olvides echar un vistazo a mis [proyectos](/es/projects).
 
   Si mi trabajo o mis proyectos te han sido de ayuda, ¡puedes apoyarme [invitándome a un café en Ko-fi](https://ko-fi.com/maikelcarballo)! Tu apoyo me motiva a seguir creando software de alta calidad. ☕🚀
 images:

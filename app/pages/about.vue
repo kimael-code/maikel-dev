@@ -50,7 +50,7 @@ useSeoMeta({
     </UPageHero>
     <UPageSection
       :ui="{
-        container: 'pt-0!'
+        container: 'pt-0! pb-8!'
       }"
     >
       <Motion
@@ -70,20 +70,31 @@ useSeoMeta({
             class="my-8"
           />
         </template>
-
-        <MDC :value="page.personal" />
-
-        <div
-          class="flex flex-row justify-center items-center py-10 -space-x-8"
-        >
-          <PolaroidItem
-            v-for="(image, index) in page.images"
-            :key="index"
-            :image="image"
-            :index
-          />
-        </div>
       </Motion>
+    </UPageSection>
+
+    <FAQSection
+      v-if="page.faq"
+      :faq="page.faq"
+    />
+
+    <UPageSection
+      :ui="{
+        container: 'pt-0!'
+      }"
+    >
+      <MDC :value="page.personal" />
+
+      <div
+        class="flex flex-row justify-center items-center py-10 -space-x-10 sm:-space-x-8"
+      >
+        <PolaroidItem
+          v-for="(image, index) in page.images"
+          :key="index"
+          :image="image"
+          :index
+        />
+      </div>
     </UPageSection>
   </UPage>
 </template>

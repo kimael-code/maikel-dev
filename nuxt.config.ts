@@ -28,6 +28,33 @@ export default defineNuxtConfig({
   content: {
     experimental: {
       sqliteConnector: 'native'
+    },
+    build: {
+      markdown: {
+        highlight: {
+          theme: {
+            default: 'github-light',
+            dark: 'github-dark'
+          },
+          langs: [
+            'rust',
+            'php',
+            'dockerfile',
+            'sql',
+            'toml',
+            'bash',
+            'ts',
+            'js',
+            'vue',
+            'json',
+            'yaml',
+            'html',
+            'css',
+            'md',
+            'mdc'
+          ]
+        }
+      }
     }
   },
 
@@ -46,7 +73,7 @@ export default defineNuxtConfig({
 
   nitro: {
     prerender: {
-      routes: ['/', '/es', '/es/about', '/es/projects', '/about', '/projects'],
+      routes: ['/', '/es', '/es/about', '/es/projects', '/es/notes', '/about', '/projects', '/notes'],
       crawlLinks: true
     }
   },

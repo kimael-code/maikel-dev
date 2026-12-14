@@ -1,5 +1,6 @@
 <script setup lang="ts">
 const { locale } = useI18n()
+const localePath = useLocalePath()
 
 const { data: page } = await useAsyncData(
   `projects-page-${locale.value}`,
@@ -82,11 +83,9 @@ useSeoMeta({
           class="flex items-center gap-2"
         >
           <UButton
-            :label="page.links[0]?.label"
-            :to="global.meetingLink"
-            target="_blank"
-            rel="noopener noreferrer"
             v-bind="page.links[0]"
+            :label="page.links[0]?.label"
+            :to="localePath({ path: '/', hash: '#contact' })"
           />
           <UButton
             :to="global.githubLink"

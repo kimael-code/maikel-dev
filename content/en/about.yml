@@ -1,19 +1,21 @@
 seo:
   title: "About Maikel Carballo | Full Stack Developer & DevOps"
-  description: "Learn more about Maikel Carballo, a Full Stack Web Developer, Systems Analyst, and IT Professor with over 6 years of experience in Laravel, Vue.js, PostgreSQL, and Docker."
-  keywords: "biography, background, experience, full stack developer, devops, systems analyst, it professor, laravel, vue, docker, gitlab ci"
+  description: "Learn more about Maikel Carballo, a Full Stack Web Developer and Systems Analyst with a DevOps focus and over 6 years of experience in Laravel, Vue.js, PostgreSQL, Docker, and exploring Rust."
+  keywords: "biography, background, experience, full stack developer, devops, systems analyst, laravel, vue, docker, gitlab ci, rust, laravel rust"
 title: About Me
-description: Full Stack Web Developer with a DevOps focus, Systems Analyst, and IT Professor.
+description: Full Stack Web Developer with a DevOps focus & Systems Analyst.
 intro: |
-  Hello! I'm Maikel Carballo, a passionate Full Stack Web Developer with DevOps expertise and IT Professor based in La Guaira, Venezuela. My main goal is to build high-quality software that not only meets technical requirements, but also streamlines operational workflows and delivers real value to organizations and businesses.
+  Hello! I'm Maikel Carballo, a Full Stack Web Developer with a DevOps focus based in La Guaira, Venezuela. My main goal is to build high-quality software that not only meets technical requirements, but also streamlines operational workflows and delivers real value to organizations and businesses.
 
-  ### The Software Engineer & Professor
+  ### Technical Journey & Teaching Roots
 
   With a track record of over six years in software development, I have had the privilege of designing, building, and maintaining mission-critical systems in the Venezuelan public sector. Since 2021, I have served as a Systems Analyst at a public financial institution, leading the development of internal platforms for comprehensive operational risk management, institutional event coordination, and financial liquidation workflows including employment certification management.
 
-  In this role, I have tackled complex real-world engineering challenges: from migrating legacy desktop applications (Visual Basic 6 and SQL Server 2005) to modern web platforms backed by **PostgreSQL**—implementing guided data-scrubbing assistants following the **Strangler Fig** philosophy to clean up highly inconsistent historical databases—to debugging and stabilizing complex third-party ERP systems.
+  In this role, I have tackled complex real-world challenges: from migrating legacy desktop applications (Visual Basic 6 and SQL Server 2005) to modern web platforms backed by **PostgreSQL**—implementing guided data-scrubbing assistants following the **Strangler Fig** philosophy to clean up highly inconsistent historical databases—to debugging and stabilizing complex third-party ERP systems.
 
-  To standardize development and accelerate delivery, I built an internal corporate starter kit powered by **Laravel, Inertia.js, Vue.js, TypeScript, and Tailwind CSS** tailored to institutional policies, and implemented automated deployment workflows using **Docker, Nginx, Container Registry, and self-hosted GitLab CI/CD pipelines with GitLab Runners**. Previously, I worked as a Programmer Analyst and cultivated my passion for teaching as a Programming Professor at Universidad Nueva Esparta (UNE)—an experience that sharpens my ability to communicate technical concepts clearly and design maintainable architectures.
+  To standardize development and accelerate delivery, I built an internal corporate starter kit powered by **Laravel, Inertia.js, Vue.js, TypeScript, and Tailwind CSS** tailored to institutional policies, and implemented automated deployment workflows using **Docker, Nginx, Container Registry, and self-hosted GitLab CI/CD pipelines with GitLab Runners**. Currently, I am expanding my skill set into **Rust** and **Laravel Rust** to bring my web development experience into high-performance, memory-safe ecosystems.
+
+  My academic background in Computer Science Education (UPEL – Instituto Pedagógico de Caracas) and my earlier years teaching programming at Universidad Nueva Esparta (UNE)—while no longer my active career—remain a daily superpower: they sharpen how clearly I communicate technical ideas, write documentation, and design maintainable architectures.
 stack:
   content: |
     ### Tools & Technologies
@@ -41,6 +43,11 @@ stack:
     - name: "Docker"
       icon: "i-simple-icons-docker"
       color: "#2496ED"
+    - name: "Rust"
+      icon: "i-simple-icons-rust"
+      color: "#CE422B"
+      badge: "Learning"
+      highlight: true
     - name: "Nginx"
       icon: "i-simple-icons-nginx"
       color: "#009639"
@@ -73,12 +80,38 @@ stack:
     - name: "VS Code"
       icon: "i-simple-icons-visualstudiocode"
       color: "#007ACC"
+faq:
+  title: Frequently Asked Questions
+  description: Clear answers about my services, technical background, and work models.
+  categories:
+    - title: Services & Work Models
+      questions:
+        - label: What solutions and services do you offer?
+          content: |
+            I design, develop, and deploy end-to-end custom web applications and systems: from tailored tools for small businesses, entrepreneurs, and SMBs (income and expense tracking, administrative workflows, case or inventory tracking, and reporting dashboards) to internal institutional platforms, migrating legacy desktop applications to the web, and containerizing environments. I also advise clients on the most cost-effective deployment strategy for their budget—from repurposing local hardware with Linux (Ubuntu/Debian) and Docker to VPS hosting or cloud platforms like Vercel.
+        - label: What is your methodology for new projects or legacy systems?
+          content: |
+            For greenfield projects, I apply **Spec Driven Development (SDD)** within an agile **Scrum** framework, turning business requirements into clear technical specifications and iterative releases. When modernizing legacy systems (such as migrating Visual Basic 6 and SQL Server 2005 desktop applications to PostgreSQL), I implement progressive data-scrubbing workflows inspired by the **Strangler Fig** pattern—using guided data-cleaning assistants to resolve historical inconsistencies even when organizational constraints require preserving the original database structure.
+        - label: What work arrangements or engagement models are you looking for?
+          content: |
+            I am available under two main models: **1) Remote roles** (Full-Time or Contractor) joining national or international development teams as a Full Stack Developer with a DevOps focus, and **2) Project-based custom web development** for businesses, startups, or organizations looking to digitize and automate their internal operations.
+    - title: "Tech Stack, DevOps & Workflow"
+      questions:
+        - label: "What is your core technology stack?"
+          content: |
+            My core stack combines **Laravel, Nuxt, Vue.js, Inertia.js, TypeScript, and Tailwind CSS**, backed by **PostgreSQL and Redis** for the data layer and **Docker + Nginx on Linux** for infrastructure—while actively expanding into **Rust** and **Laravel Rust**. I also have hands-on experience maintaining, debugging, and extending existing systems built with **Yii2, CodeIgniter, React**, and third-party ERP platforms. You can explore the full list right above on this page.
+        - label: "What hands-on experience do you have with DevOps and CI/CD automation?"
+          content: |
+            I have designed and implemented end-to-end **CI/CD pipelines on self-hosted GitLab instances using GitLab Runners** across multiple production systems. My pipelines automate static analysis and code style checks (**Laravel Pint, PHPStan, vue-tsc**), automated **Pest** test suites in isolated ephemeral **Docker Compose** environments, semantic auto-versioning, multi-stage Docker image builds (`app` + `Nginx`) pushed to a private **Container Registry**, and remote SSH deployments to QA and production servers.
+        - label: "How do you integrate Artificial Intelligence into your development workflow?"
+          content: |
+            I use **Agentic AI** as a development copilot to accelerate code analysis, automated test authoring, refactoring, debugging, and technical documentation. Every architectural decision, data model, security policy, and business rule is strictly reviewed and validated under my professional judgment.
 personal: |
   ### Beyond the Screen
 
   Beyond the code, I'm a family-oriented person and happily partnered 💞. When I'm not programming, you might find me playing Dragonheir: Silent Gods 🎮, listening to good music 🎵, or capturing moments with my camera 📸.
 
-  Thank you for taking an interest in my professional journey. If you feel my experience and approach can help bring your next big idea to life or solve a complex technical challenge, I'd love to [chat](https://bsky.app/profile/maikel-dev.bsky.social)! Don't forget to take a look at my [projects](/projects).
+  Thank you for taking an interest in my professional journey. If you feel my experience and approach can help bring your next big idea to life or solve a complex technical challenge, I'd love to [chat](/#contact)! Don't forget to take a look at my [projects](/projects).
 
   If my work or projects have been helpful to you, feel free to support me by [buying me a coffee on Ko-fi](https://ko-fi.com/maikelcarballo)! Your support fuels my passion for building high-quality software. ☕🚀
 images:

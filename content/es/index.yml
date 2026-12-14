@@ -1,38 +1,14 @@
 seo:
   title: "Maikel Carballo - Desarrollador Web Full Stack & DevOps"
-  description: "Portafolio de Maikel Carballo, Desarrollador Web Full Stack con conocimientos de DevOps y más de 6 años de experiencia en PHP, Laravel, Vue.js, Nuxt, PostgreSQL y Docker."
-  keywords: "Desarrollador Web Full Stack, DevOps, Desarrollador PHP, Desarrollador Laravel, Programador de Venezuela, Maikel Carballo, Vue.js, Inertia.js, PostgreSQL, TypeScript, Nuxt, Docker, CI/CD."
-title: "Maikel Carballo: Desarrollador Web Full Stack y Profesor de Informática"
-description: "Construyendo y desplegando soluciones web robustas, escalables y seguras para optimizar procesos reales. Más de 6 años de experiencia en desarrollo Full Stack (Laravel, Vue.js, Nuxt, PostgreSQL) y automatización DevOps con Docker y CI/CD."
-hero:
-  images:
-    - src: /hero/arkeo-1.avif
-      alt: "Arkeo Financiero - Dashboard"
-    - src: /hero/arkeo-2.avif
-      alt: "Arkeo Financiero - Análisis"
-    - src: /hero/gedezmp-1.avif
-      alt: "Generador de archivos ZMP"
-    - src: /hero/mi-admin-usuarios-1.avif
-      alt: "Administrador de usuarios"
-    - src: /hero/scbmk-1.avif
-      alt: "Sistema de Control Base mk"
-    - src: /hero/participacion-nuxt.avif
-      alt: "Participación Nuxt"
-    - src: /hero/infra-roble-terminal-1.avif
-      alt: "Infraestructura Docker Roble"
-    - src: /hero/infra-roble-terminal-2.avif
-      alt: "Script de Instalación Roble"
-    - src: /hero/cuenta-casos-1.avif
-      alt: "CuentaCasos Dashboard"
-    - src: /hero/cuenta-casos-2.avif
-      alt: "CuentaCasos TallyMarks"
-    - src: /hero/status-contable-1.avif
-      alt: "Seguimiento de egresos e ingresos"
+  description: "Portafolio de Maikel Carballo, Desarrollador Web Full Stack con conocimientos de DevOps y más de 6 años de experiencia en PHP, Laravel, Vue.js, Nuxt, PostgreSQL, Docker y explorando Rust."
+  keywords: "Desarrollador Web Full Stack, DevOps, Desarrollador PHP, Desarrollador Laravel, Rust, Laravel Rust, Programador de Venezuela, Maikel Carballo, Vue.js, Inertia.js, PostgreSQL, TypeScript, Nuxt, Docker, CI/CD."
+title: "Maikel Carballo: Desarrollador Web Full Stack & DevOps"
+description: "Construyendo y desplegando soluciones web robustas, escalables y seguras para optimizar procesos reales. Más de 6 años de experiencia en desarrollo Full Stack (Laravel, Vue.js, Nuxt, PostgreSQL), automatización DevOps con Docker y CI/CD, y explorando Rust."
 about:
   title: "Sobre Mí"
   description: |
-    ¡Hola! Soy Maikel Carballo, Desarrollador Web Full Stack con enfoque en prácticas DevOps y Profesor de Informática residenciado en La Guaira, Venezuela.
-    Con más de 6 años de experiencia, diseño, construyo y automatizo el despliegue de aplicaciones web que modernizan procesos operativos, sanean datos heredados y entregan valor real a instituciones y negocios.
+    ¡Hola! Soy Maikel Carballo, Desarrollador Web Full Stack con enfoque en prácticas DevOps residenciado en La Guaira, Venezuela.
+    Con más de 6 años de experiencia —y raíces académicas en la docencia de la informática—, diseño, construyo y automatizo el despliegue de aplicaciones web que modernizan procesos operativos, sanean datos heredados y entregan valor real a instituciones y negocios.
 experience:
   title: "Experiencia Laboral"
   items:
@@ -57,9 +33,33 @@ experience:
         # logo: "i-simple-icons-linear"
         url: "https://une.edu.ve/"
         color: "#9b9b2c"
+featuredProjects:
+  title: "Proyectos Destacados"
+  description: "Tres soluciones representativas de mi trabajo en Full Stack, arquitecturas Laravel + Vue e infraestructura Docker."
+  viewAllLabel: "Ver todos"
+now:
+  title: "En el Radar"
+  eyebrow: "Nueva etapa · Camino a Rustacean"
+  command: "laravel new app --rust"
+  description: "Actualmente estoy sumergiéndome en Rust para llevar mi experiencia construyendo sistemas en producción con Laravel, Inertia y Vue hacia una nueva capa de rendimiento y seguridad en memoria, comenzando a explorar Laravel Rust (Tokio + Axum)."
+  focus:
+    - "Fundamentos de Rust (Ownership & Borrowing)"
+    - "Laravel Rust (Beta · Tokio + Axum)"
+    - "Inertia + Vue sobre backend en Rust"
+  ferrisNotes:
+    - "Compilando una nueva etapa: de Laravel PHP + Vue hacia Rust."
+    - "Si pasa el borrow checker, duermes más tranquilo en producción."
+    - "Próxima meta: builds Docker multi-etapa con binarios Rust ultraligeros."
+  link:
+    label: "Explorar Laravel Rust"
+    to: "https://laravel.com/rust"
+latestNotes:
+  title: "Notas Recientes"
+  description: "Apuntes breves sobre Rust, Laravel y automatización DevOps."
+  viewAllLabel: "Ver todas"
 stack:
   title: "Mi Stack Principal"
-  description: "Las tecnologías centrales que utilizo para dar vida a proyectos modernos y robustos."
+  description: "Las tecnologías centrales que utilizo en producción y la nueva frontera que estoy explorando."
   items:
     - name: "Laravel"
       icon: "i-simple-icons-laravel"
@@ -82,30 +82,27 @@ stack:
     - name: "Docker"
       icon: "i-simple-icons-docker"
       color: "#2496ED"
-faq:
-  title: "Preguntas Frecuentes"
-  description: "Respuestas claras sobre mis servicios, experiencia técnica y modalidades de trabajo."
-  categories:
-    - title: "Servicios y Modalidades"
-      questions:
-        - label: "¿Qué soluciones y servicios ofreces?"
-          content: |
-            Diseño, desarrollo y despliego aplicaciones y sistemas web a medida de principio a fin: desde soluciones para negocios, emprendimientos y PYMES (control de ingresos y egresos, gestión administrativa, seguimiento de casos o inventarios y paneles de reportes) hasta sistemas internos institucionales, migración de aplicaciones de escritorio heredadas (*legacy*) hacia la web y contenedorización de entornos. Además, asesoro sobre la mejor alternativa de despliegue según el presupuesto del proyecto: desde reutilizar hardware local con Linux (Ubuntu/Debian) y Docker hasta servidores VPS o plataformas en la nube como Vercel.
-        - label: "¿Cuál es tu metodología para proyectos nuevos o sistemas legacy?"
-          content: |
-            En desarrollos desde cero aplico **Spec Driven Development (SDD)** dentro de un marco ágil (**Scrum**), transformando requerimientos de negocio en especificaciones técnicas precisas y entregas iterativas. En la modernización de sistemas *legacy* (como migraciones desde Visual Basic 6 y SQL Server hacia PostgreSQL), implemento estrategias de saneamiento progresivo basadas en el patrón **Strangler Fig** y asistentes interactivos de depuración de datos, permitiendo limpiar inconsistencias históricas incluso cuando por restricciones operativas debe conservarse la estructura de datos original.
-        - label: "¿Qué modalidades de trabajo o contratación buscas?"
-          content: |
-            Estoy disponible en dos modalidades principales: **1) Incorporación remota** (Full-Time o Contractor) en equipos de ingeniería nacionales o internacionales como Desarrollador Full Stack con enfoque DevOps, y **2) Desarrollo de sistemas web a medida por proyecto** para comercios, emprendimientos o empresas que necesiten digitalizar y automatizar sus operaciones.
-    - title: "Tecnologías, DevOps y Flujo"
-      questions:
-        - label: "¿Cuál es tu stack tecnológico principal?"
-          content: |
-            Mi stack principal integra **Laravel, Nuxt, Vue.js, Inertia.js, TypeScript y Tailwind CSS**, respaldado por **PostgreSQL y Redis** en la capa de datos y **Docker + Nginx sobre Linux** en infraestructura. También cuento con experiencia dando soporte, corrigiendo incidencias y evolucionando sistemas construidos en **Yii2, CodeIgniter, React** y plataformas tipo ERP de terceros. Puedes consultar el listado completo en mi sección [Sobre Mí](/es/about).
-        - label: "¿Qué experiencia práctica tienes en DevOps y automatización CI/CD?"
-          content: |
-            He diseñado e implementado flujos completos de **CI/CD en instancias self-hosted de GitLab con GitLab Runners** para múltiples sistemas en producción. Mis pipelines automatizan el análisis estático y de estilo (**Laravel Pint, PHPStan, vue-tsc**), la ejecución de pruebas con **Pest** en entornos efímeros aislados con **Docker Compose**, el versionado semántico automático, la construcción de imágenes multi-etapa (`app` + `Nginx`) en **Container Registry** privado y el despliegue remoto vía SSH hacia entornos de QA y producción.
-        - label: "¿Cómo integras la Inteligencia Artificial en tu flujo de ingeniería?"
-          content: |
-            Utilizo **IA Agéntica** como copiloto de ingeniería para acelerar el análisis de código, la escritura de pruebas automatizadas, la refactorización, el *debugging* y la documentación técnica. Todas las decisiones de arquitectura, modelado de datos, seguridad y lógica de negocio pasan estrictamente por mi validación profesional.
+    - name: "Rust"
+      icon: "i-simple-icons-rust"
+      color: "#CE422B"
+      badge: "Explorando"
+      highlight: true
+contact:
+  title: "Contacto"
+  description: "Disponible para oportunidades remotas y proyectos web a medida."
+  gateHint: "Desliza a Ferris para revelar mis canales directos →"
+  sliderLabel: "Desliza a Ferris hasta el 100% para verificar que eres humano y revelar los canales de contacto"
+  unlockedHint: "Para oportunidades laborales o proyectos formales, LinkedIn es la vía más directa."
+  recommendedBadge: "Recomendado"
+  resetLabel: "Ocultar"
+  channels:
+    linkedin:
+      label: "LinkedIn"
+      caption: "Oportunidades laborales, empresas y contacto formal"
+    discord:
+      label: "Discord"
+      caption: "Conversaciones directas, comunidad y consultas técnicas"
+    bluesky:
+      label: "Bluesky"
+      caption: "Networking dev, aprendizajes en Rust y novedades"
 language: es
